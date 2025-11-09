@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <%- include('nav') %>
+    <div class="container">
+      <h1>🍎 Welcome to Fruitly 🍌</h1>
+      <p style="text-align: center; font-size: 1.1em; color: #2d5016;">Your fresh fruit destination! Naturally sweet, always fresh ❤️</p>
+      
+      <div class="store-info">
+        <h2>🍓 About Fruitly</h2>
+        <p>We bring you the freshest and most delicious fruits directly from local farms. Every fruit is carefully selected to ensure the best quality and taste for our customers.</p>
+        
+        <div class="features">
+          <div class="feature-item">
+            <h3>🌱 Fresh from Farm</h3>
+            <p>Directly sourced from local farmers</p>
+          </div>
+          <div class="feature-item">
+            <h3>🚚 Same Day Delivery</h3>
+            <p>Fresh fruits delivered to your doorstep</p>
+          </div>
+          <div class="feature-item">
+            <h3>💚 100% Natural</h3>
+            <p>No preservatives, just pure goodness</p>
+          </div>
+        </div>
+      </div>
+
+      <% if (featuredProducts && featuredProducts.length > 0) { %>
+        <h2>🌟 Featured Fruits</h2>
+        <div class="products-grid">
+          <% featuredProducts.forEach(function(product) { %>
+            <div class="product-card">
+              <h3><%= product.name %></h3>
+              <p class="price">Rp <%= product.price.toLocaleString() %></p>
+              <p><%= product.description.length > 80 ? product.description.substring(0, 80) + '...' : product.description %></p>
+              <p><strong>Stock:</strong> <%= product.stock %> available</p>
+              <div class="product-actions">
+                <a href="/products/<%= product.id %>" class="btn">View Details</a>
+                <a href="/api/products/<%= product.id %>" class="btn-api" target="_blank">API JSON</a>
+              </div>
+            </div>
+          <% }); %>
+        </div>
+        
+        <div style="text-align: center; margin-top: 30px;">
+          <a href="/products" class="btn-orange">View All Fruits</a>
+        </div>
+      <% } %>
+    </div>
+  </body>
+</html>

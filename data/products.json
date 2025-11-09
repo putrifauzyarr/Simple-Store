@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Apple",
+    "description": "Fuji Apple (400 g)",
+    "price": 44900
+  },
+  {
+    "id": 2,
+    "name": "Banana",
+    "description": "Cavendish Banana (500 g)",
+    "price": 15000
+  },
+  {
+    "id": 3,
+    "name": "Avocado",
+    "description": "Avocado (1.1 kg)",
+    "price": 40000
+  },
+  {
+    "id": 4,
+    "name": "Pear",
+    "description": "Sweet pear (1.1 kg)",
+    "price": 38500
+  },
+  {
+    "id": 5,
+    "name": "Green Grapes",
+    "description": "Green shine muscat (500 g)",
+    "price": 38000
+  },
+  {
+    "id": 6,
+    "name": "Mango",
+    "description": "Sweet mango (1 kg)",
+    "price": 30000
+  }
+]

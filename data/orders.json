@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "userId": 1,
+    "products": [
+      {
+        "productId": 1,
+        "name": "Apple",
+        "quantity": 1,
+        "price": 44900
+      }
+    ],
+    "totalAmount": 44900,
+    "status": "pending",
+    "createdAt": "2025-11-09"
+  }
+]

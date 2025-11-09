@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <%- include('nav') %>
+    <div class="container">
+      <h1>🎉 Order Successful!</h1>
+      <div class="order-details">
+        <p><strong>Order ID:</strong> #<%= order.id %></p>
+        <p><strong>Total Amount:</strong> Rp <%= order.totalAmount.toLocaleString() %></p>
+        <p><strong>Status:</strong> <%= order.status %></p>
+        <p><strong>Order Date:</strong> <%= order.createdAt %></p>
+        
+        <h3>Order Items:</h3>
+        <ul>
+          <% order.products.forEach(function(product) { %>
+            <li><%= product.name %> - <%= product.quantity %> x Rp <%= product.price.toLocaleString() %></li>
+          <% }) %>
+        </ul>
+        
+        <div class="links" style="margin-top: 20px;">
+          <a href="/products" class="btn-continue">Continue Shopping</a>
+          <a href="/" class="btn" style="background: #6c757d;">Back to Home</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

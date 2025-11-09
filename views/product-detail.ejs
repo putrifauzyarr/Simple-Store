@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%= title %></title>
+    <link rel='stylesheet' href='/stylesheets/style.css' />
+  </head>
+  <body>
+    <%- include('nav') %>
+    <div class="container">
+      <h1><%= product.name %></h1>
+      <div class="product-detail">
+        <p><strong>Description:</strong> <%= product.description %></p>
+        <p><strong>Price:</strong> Rp <%= product.price.toLocaleString() %></p>
+        <div class="links">
+          <a href="/products" class="btn">Back to Products</a>
+          <a href="/api/products/<%= product.id %>" class="btn-api" target="_blank">View API JSON</a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
